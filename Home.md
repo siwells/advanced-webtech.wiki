@@ -2,3 +2,4 @@
 * [[HowTo]]
 * [[Project Ideas]]
 * [[Resources]]
+* [[Support]]
