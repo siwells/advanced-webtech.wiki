@@ -37,9 +37,11 @@ Now make the file executable using the following command
     $ chmod 700 wrap_ssh.sh
 
 Edit your .profile file and add the following line:
+
     export GIT_SSH=~/.ssh/wrap_ssh.sh
 
 Now tell Levinux to use the updated .profile file:
-    source .profile
+
+    $ source .profile
 
 You should now be able to clone your repo from Github using the "Clone with SSH option" instead of HTTPS. This option means that you can communicate with Github without ever having to enter your credentials again.
