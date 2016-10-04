@@ -14,9 +14,14 @@
 * [BBC Global Experience Language](http://www.bbc.co.uk/gel)
 * [Material Design Lite](http://www.getmdl.io/)
 
-# Example Style Guides
+# Style Guides
 
-Style guides are basically a single page that demonstrates every 
+Style guides - Documenting all the aspects that can make up the style for your site. 
+
+
+* [A nice article by Anna Debenham on various approaches style guide](https://24ways.org/2011/front-end-style-guides/)
+
+## Examples
 
 * [Paul Robert Lloyd's Style Guide](https://paulrobertlloyd.com/styleguide/)
 * [A personal style guide for the oli.jp site](http://oli.jp/2011/style-guide/)
