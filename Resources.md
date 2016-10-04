@@ -11,4 +11,20 @@
 
 # Design
 
+* [BBC Global Experience Language](http://www.bbc.co.uk/gel)
 * [Material Design Lite](http://www.getmdl.io/)
+
+# Example Style Guides
+
+Style guides are basically a single page that demonstrates every 
+
+* [Paul Robert Lloyd's Style Guide](https://paulrobertlloyd.com/styleguide/)
+* [A personal style guide for the oli.jp site](http://oli.jp/2011/style-guide/)
+
+## Design documents encompassing wider platforms & Media
+
+Similar design documents used in different areas. Take note of the idea that design can be consistent across multiple platforms and media, not just on the web or mobile or digital platforms.
+
+* [NHS Brand Guidelines](http://www.nhsidentity.nhs.uk/)
+* [Transport for London Design Standards](https://tfl.gov.uk/info-for/suppliers-and-contractors/design-standards?intcmp=4530)
+* [Transport for London 'Streets Toolkit'](https://tfl.gov.uk/corporate/publications-and-reports/streets-toolkit)
