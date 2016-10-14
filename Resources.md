@@ -39,3 +39,5 @@ Similar design documents used in different areas. Take note of the idea that des
 * [](https://coolors.co/)
 * []()
 * []()
+* []()
+* []()
