@@ -36,8 +36,8 @@ Similar design documents used in different areas. Take note of the idea that des
 
 # Colour Tools
 
-* [](https://coolors.co/)
-* []()
-* []()
-* []()
-* []()
+* [Coolors](https://coolors.co/) colour scheme generator
+* [Colour Lovers](http://www.colourlovers.com/palettes) colour palettes
+* [Paletton](http://paletton.com/) colour palette generator
+* [Colour Palettes & Colour Schemes](http://www.color-hex.com/color-palettes/)
+* [Adobe Colour](https://color.adobe.com/create/color-wheel/) - This one is really nice
