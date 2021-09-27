@@ -4,3 +4,13 @@
 * An RSS reader web-app that pulls feeds from a list of sites, caches the data, and displays the entries from the feeds in various ways, e.g. all entries from all feeds, all entries from selected feed, etc
 * A coursework demo slot sign-up app
 * A web-app that can run locally (i.e. on a users personal machine) & serve up the pages of a GitHub wiki enabling them to be edited and used when a user is offline then sync'ed back to GitHub later.
+* Public key (encryption) server for the School of Computing
+* Ephemeral Messaging system for secure chat
+* (Micro-)Blog Hosting System/ Multi-user blog hosting/ Static blog building system
+* Social Network/Media Clone
+* Bulletin Board System
+* Photo/Video/Music sharing/discovery
+* Todo/Productivity/Motivational/Life Hack/Fitness systems
+* Online game - text/arcaded/etc.
+* Language/Knowledge learning, e.g. flashcard system
+* Social Bookmarking/URL shortening system
