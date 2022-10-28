@@ -19,18 +19,17 @@
 Style guides - Documenting all the aspects that can make up the style for your site. 
 
 
-* [A nice article by Anna Debenham on various approaches style guide](https://24ways.org/2011/front-end-style-guides/)
+* [A nice article by Anna Debenham on various approaches style guide](https://web.archive.org/web/20220614224704/https://24ways.org/2011/front-end-style-guides/)[Web Archive Version]
 
 ## Examples
 
 * [Paul Robert Lloyd's Style Guide](https://paulrobertlloyd.com/styleguide/)
-* [A personal style guide for the oli.jp site](http://oli.jp/2011/style-guide/)
 
 ## Design documents encompassing wider platforms & Media
 
 Similar design documents used in different areas. Take note of the idea that design can be consistent across multiple platforms and media, not just on the web or mobile or digital platforms.
 
-* [NHS Brand Guidelines](http://www.nhsidentity.nhs.uk/)
+* [NHS Brand Guidelines](https://www.england.nhs.uk/nhsidentity/)
 * [Transport for London Design Standards](https://tfl.gov.uk/info-for/suppliers-and-contractors/design-standards?intcmp=4530)
 * [Transport for London 'Streets Toolkit'](https://tfl.gov.uk/corporate/publications-and-reports/streets-toolkit)
 
