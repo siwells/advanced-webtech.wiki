@@ -11,6 +11,12 @@
 * Bulletin Board System
 * Photo/Video/Music sharing/discovery
 * Todo/Productivity/Motivational/Life Hack/Fitness systems
-* Online game - text/arcaded/etc.
+* Online game - text/arcade/etc.
+* Quiz Site
 * Language/Knowledge learning, e.g. flashcard system
 * Social Bookmarking/URL shortening system
+* Personal note taking web-app (could be extended into a collaborative app but that's quite challenging)
+* Personal wiki (related to (1) but with a particular internal linking structure)
+* Language learning web-app
+* Flash card style web-app for information learning
+* Module information site - collect and organise the lecture slides and notes from your modules
