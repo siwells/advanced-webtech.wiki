@@ -11,7 +11,7 @@
 * Bulletin Board System
 * Photo/Video/Music sharing/discovery
 * Todo/Productivity/Motivational/Life Hack/Fitness systems
-* Online game - text/arcade/etc.
+* Online game - text/arcade/etc. Single or multi-player? Storytelling/text-based/HTML or with simple graphics? Designed or procedurally generated world? Clone of an existing game or something novel? How about a procedurally generated dungeon crawler?
 * Quiz Site
 * Language/Knowledge learning, e.g. flashcard system
 * Social Bookmarking/URL shortening system
@@ -20,3 +20,4 @@
 * Language learning web-app
 * Flash card style web-app for information learning
 * Module information site - collect and organise the lecture slides and notes from your modules
+* If you're interested in entrepreneurship, then why not do a reddit or hackernews search for "software as a service" (SAAS) or startup ideas and see what other people have suggested and discussed?
